@@ -346,6 +346,7 @@ SITEMAP_STATIC = [
     "rajab.html",
     "zakat-calculator.html",
     "chand-raat.html",
+    "eid-prayer-time.html",
     "duas/sehri-iftar.html",
     "ramadan/",
     "surah/",
