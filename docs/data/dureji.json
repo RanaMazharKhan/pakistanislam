@@ -1,35 +1,35 @@
 {
   "city": "Dureji",
-  "gregorian_date": "05-12-2026",
-  "hijri_date": "25 Jumādá al-ākhirah 1448",
-  "hijri_date_ur": "25 جُمادى الآخرة 1448ھ",
+  "gregorian_date": "06-12-2026",
+  "hijri_date": "26 Jumādá al-ākhirah 1448",
+  "hijri_date_ur": "26 جُمادى الآخرة 1448ھ",
   "timings": {
     "Fajr": "05:42",
-    "Sunrise": "07:03",
-    "Dhuhr": "12:21",
+    "Sunrise": "07:04",
+    "Dhuhr": "12:22",
     "Asr": "16:03",
     "Sunset": "17:39",
     "Maghrib": "17:39",
     "Isha": "19:01",
     "Imsak": "05:32",
-    "Midnight": "00:21",
-    "Firstthird": "22:07",
-    "Lastthird": "02:35"
+    "Midnight": "00:22",
+    "Firstthird": "22:08",
+    "Lastthird": "02:36"
   },
-  "fetched_at": "05 December 2026, 06:28 AM",
+  "fetched_at": "06 December 2026, 05:42 AM",
   "jafria": {
-    "Fajr": "05:51",
-    "Sunrise": "07:03",
-    "Dhuhr": "12:21",
+    "Fajr": "05:52",
+    "Sunrise": "07:04",
+    "Dhuhr": "12:22",
     "Asr": "15:20",
     "Sunset": "17:39",
-    "Maghrib": "17:54",
+    "Maghrib": "17:55",
     "Isha": "18:42",
-    "Imsak": "05:41",
-    "Midnight": "00:21",
-    "Firstthird": "22:07",
-    "Lastthird": "02:35"
+    "Imsak": "05:42",
+    "Midnight": "00:22",
+    "Firstthird": "22:08",
+    "Lastthird": "02:36"
   },
-  "hijri_date_after_maghrib": "26 Jumādá al-ākhirah 1448",
-  "hijri_date_after_maghrib_ur": "26 جُمادى الآخرة 1448ھ"
+  "hijri_date_after_maghrib": "27 Jumādá al-ākhirah 1448",
+  "hijri_date_after_maghrib_ur": "27 جُمادى الآخرة 1448ھ"
 }
