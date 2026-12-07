@@ -1,35 +1,35 @@
 {
   "city": "Mastung",
-  "gregorian_date": "06-12-2026",
-  "hijri_date": "26 Jumādá al-ākhirah 1448",
-  "hijri_date_ur": "26 جُمادى الآخرة 1448ھ",
+  "gregorian_date": "07-12-2026",
+  "hijri_date": "27 Jumādá al-ākhirah 1448",
+  "hijri_date_ur": "27 جُمادى الآخرة 1448ھ",
   "timings": {
-    "Fajr": "05:49",
-    "Sunrise": "07:14",
-    "Dhuhr": "12:23",
+    "Fajr": "05:50",
+    "Sunrise": "07:15",
+    "Dhuhr": "12:24",
     "Asr": "15:56",
     "Sunset": "17:33",
     "Maghrib": "17:33",
     "Isha": "18:58",
-    "Imsak": "05:39",
-    "Midnight": "00:23",
+    "Imsak": "05:40",
+    "Midnight": "00:24",
     "Firstthird": "22:07",
-    "Lastthird": "02:40"
+    "Lastthird": "02:41"
   },
-  "fetched_at": "06 December 2026, 02:04 PM",
+  "fetched_at": "07 December 2026, 05:51 AM",
   "jafria": {
     "Fajr": "05:59",
-    "Sunrise": "07:14",
-    "Dhuhr": "12:23",
+    "Sunrise": "07:15",
+    "Dhuhr": "12:24",
     "Asr": "15:15",
     "Sunset": "17:33",
     "Maghrib": "17:49",
-    "Isha": "18:38",
+    "Isha": "18:39",
     "Imsak": "05:49",
-    "Midnight": "00:23",
+    "Midnight": "00:24",
     "Firstthird": "22:07",
-    "Lastthird": "02:40"
+    "Lastthird": "02:41"
   },
-  "hijri_date_after_maghrib": "27 Jumādá al-ākhirah 1448",
-  "hijri_date_after_maghrib_ur": "27 جُمادى الآخرة 1448ھ"
+  "hijri_date_after_maghrib": "28 Jumādá al-ākhirah 1448",
+  "hijri_date_after_maghrib_ur": "28 جُمادى الآخرة 1448ھ"
 }
