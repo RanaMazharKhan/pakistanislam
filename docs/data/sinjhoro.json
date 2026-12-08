@@ -1,35 +1,35 @@
 {
   "city": "Sinjhoro",
-  "gregorian_date": "07-12-2026",
-  "hijri_date": "27 Jumādá al-ākhirah 1448",
-  "hijri_date_ur": "27 جُمادى الآخرة 1448ھ",
+  "gregorian_date": "08-12-2026",
+  "hijri_date": "28 Jumādá al-ākhirah 1448",
+  "hijri_date_ur": "28 جُمادى الآخرة 1448ھ",
   "timings": {
-    "Fajr": "05:37",
+    "Fajr": "05:38",
     "Sunrise": "06:59",
     "Dhuhr": "12:16",
     "Asr": "15:57",
     "Sunset": "17:33",
     "Maghrib": "17:33",
     "Isha": "18:55",
-    "Imsak": "05:27",
+    "Imsak": "05:28",
     "Midnight": "00:16",
     "Firstthird": "22:02",
-    "Lastthird": "02:30"
+    "Lastthird": "02:31"
   },
-  "fetched_at": "07 December 2026, 09:58 AM",
+  "fetched_at": "08 December 2026, 11:19 AM",
   "jafria": {
-    "Fajr": "05:46",
+    "Fajr": "05:47",
     "Sunrise": "06:59",
     "Dhuhr": "12:16",
     "Asr": "15:14",
     "Sunset": "17:33",
     "Maghrib": "17:49",
-    "Isha": "18:36",
-    "Imsak": "05:36",
+    "Isha": "18:37",
+    "Imsak": "05:37",
     "Midnight": "00:16",
     "Firstthird": "22:02",
-    "Lastthird": "02:30"
+    "Lastthird": "02:31"
   },
-  "hijri_date_after_maghrib": "28 Jumādá al-ākhirah 1448",
-  "hijri_date_after_maghrib_ur": "28 جُمادى الآخرة 1448ھ"
+  "hijri_date_after_maghrib": "29 Jumādá al-ākhirah 1448",
+  "hijri_date_after_maghrib_ur": "29 جُمادى الآخرة 1448ھ"
 }
