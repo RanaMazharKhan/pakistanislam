@@ -1,11 +1,11 @@
 {
   "city": "Jam Nawaz Ali",
-  "gregorian_date": "09-12-2026",
-  "hijri_date": "29 Jumādá al-ākhirah 1448",
-  "hijri_date_ur": "29 جُمادى الآخرة 1448ھ",
+  "gregorian_date": "10-12-2026",
+  "hijri_date": "1 Rajab 1448",
+  "hijri_date_ur": "1 رَجَب 1448ھ",
   "timings": {
     "Fajr": "05:38",
-    "Sunrise": "06:59",
+    "Sunrise": "07:00",
     "Dhuhr": "12:17",
     "Asr": "15:58",
     "Sunset": "17:34",
@@ -14,22 +14,22 @@
     "Imsak": "05:28",
     "Midnight": "00:17",
     "Firstthird": "22:03",
-    "Lastthird": "02:31"
+    "Lastthird": "02:32"
   },
-  "fetched_at": "09 December 2026, 08:58 AM",
+  "fetched_at": "10 December 2026, 01:00 PM",
   "jafria": {
-    "Fajr": "05:47",
-    "Sunrise": "06:59",
+    "Fajr": "05:48",
+    "Sunrise": "07:00",
     "Dhuhr": "12:17",
     "Asr": "15:15",
     "Sunset": "17:34",
-    "Maghrib": "17:49",
+    "Maghrib": "17:50",
     "Isha": "18:37",
-    "Imsak": "05:37",
+    "Imsak": "05:38",
     "Midnight": "00:17",
     "Firstthird": "22:03",
-    "Lastthird": "02:31"
+    "Lastthird": "02:32"
   },
-  "hijri_date_after_maghrib": "1 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "1 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "2 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "2 رَجَب 1448ھ"
 }

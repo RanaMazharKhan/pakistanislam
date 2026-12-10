@@ -1,35 +1,35 @@
 {
   "city": "Ormara",
-  "gregorian_date": "09-12-2026",
-  "hijri_date": "29 Jumādá al-ākhirah 1448",
-  "hijri_date_ur": "29 جُمادى الآخرة 1448ھ",
+  "gregorian_date": "10-12-2026",
+  "hijri_date": "1 Rajab 1448",
+  "hijri_date_ur": "1 رَجَب 1448ھ",
   "timings": {
     "Fajr": "05:54",
-    "Sunrise": "07:15",
+    "Sunrise": "07:16",
     "Dhuhr": "12:34",
     "Asr": "16:16",
     "Sunset": "17:52",
     "Maghrib": "17:52",
-    "Isha": "19:13",
+    "Isha": "19:14",
     "Imsak": "05:44",
     "Midnight": "00:34",
     "Firstthird": "22:20",
-    "Lastthird": "02:47"
+    "Lastthird": "02:48"
   },
-  "fetched_at": "09 December 2026, 08:58 AM",
+  "fetched_at": "10 December 2026, 01:00 PM",
   "jafria": {
-    "Fajr": "06:03",
-    "Sunrise": "07:15",
+    "Fajr": "06:04",
+    "Sunrise": "07:16",
     "Dhuhr": "12:34",
     "Asr": "15:33",
     "Sunset": "17:52",
-    "Maghrib": "18:07",
+    "Maghrib": "18:08",
     "Isha": "18:55",
-    "Imsak": "05:53",
+    "Imsak": "05:54",
     "Midnight": "00:34",
     "Firstthird": "22:20",
-    "Lastthird": "02:47"
+    "Lastthird": "02:48"
   },
-  "hijri_date_after_maghrib": "1 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "1 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "2 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "2 رَجَب 1448ھ"
 }
