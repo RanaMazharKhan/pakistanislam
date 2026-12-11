@@ -1,13 +1,13 @@
 {
   "city": "Mansehra",
-  "gregorian_date": "10-12-2026",
-  "hijri_date": "1 Rajab 1448",
-  "hijri_date_ur": "1 رَجَب 1448ھ",
+  "gregorian_date": "11-12-2026",
+  "hijri_date": "2 Rajab 1448",
+  "hijri_date_ur": "2 رَجَب 1448ھ",
   "timings": {
     "Fajr": "05:33",
-    "Sunrise": "07:02",
+    "Sunrise": "07:03",
     "Dhuhr": "12:00",
-    "Asr": "15:19",
+    "Asr": "15:20",
     "Sunset": "16:57",
     "Maghrib": "16:57",
     "Isha": "18:27",
@@ -16,20 +16,20 @@
     "Firstthird": "21:39",
     "Lastthird": "02:21"
   },
-  "fetched_at": "10 December 2026, 01:00 PM",
+  "fetched_at": "11 December 2026, 02:32 PM",
   "jafria": {
     "Fajr": "05:43",
-    "Sunrise": "07:02",
+    "Sunrise": "07:03",
     "Dhuhr": "12:00",
     "Asr": "14:40",
     "Sunset": "16:57",
-    "Maghrib": "17:14",
+    "Maghrib": "17:15",
     "Isha": "18:07",
     "Imsak": "05:33",
     "Midnight": "00:00",
     "Firstthird": "21:39",
     "Lastthird": "02:21"
   },
-  "hijri_date_after_maghrib": "2 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "2 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "3 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "3 رَجَب 1448ھ"
 }

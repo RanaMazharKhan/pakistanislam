@@ -1,35 +1,35 @@
 {
   "city": "Tandlianwala",
-  "gregorian_date": "10-12-2026",
-  "hijri_date": "1 Rajab 1448",
-  "hijri_date_ur": "1 رَجَب 1448ھ",
+  "gregorian_date": "11-12-2026",
+  "hijri_date": "2 Rajab 1448",
+  "hijri_date_ur": "2 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "05:28",
+    "Fajr": "05:29",
     "Sunrise": "06:55",
-    "Dhuhr": "12:00",
-    "Asr": "15:28",
-    "Sunset": "17:05",
-    "Maghrib": "17:05",
+    "Dhuhr": "12:01",
+    "Asr": "15:29",
+    "Sunset": "17:06",
+    "Maghrib": "17:06",
     "Isha": "18:32",
-    "Imsak": "05:18",
+    "Imsak": "05:19",
     "Midnight": "00:00",
     "Firstthird": "21:42",
-    "Lastthird": "02:18"
+    "Lastthird": "02:19"
   },
-  "fetched_at": "10 December 2026, 01:00 PM",
+  "fetched_at": "11 December 2026, 02:32 PM",
   "jafria": {
-    "Fajr": "05:38",
+    "Fajr": "05:39",
     "Sunrise": "06:55",
-    "Dhuhr": "12:00",
+    "Dhuhr": "12:01",
     "Asr": "14:47",
-    "Sunset": "17:05",
+    "Sunset": "17:06",
     "Maghrib": "17:22",
     "Isha": "18:12",
-    "Imsak": "05:28",
+    "Imsak": "05:29",
     "Midnight": "00:00",
     "Firstthird": "21:42",
-    "Lastthird": "02:18"
+    "Lastthird": "02:19"
   },
-  "hijri_date_after_maghrib": "2 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "2 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "3 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "3 رَجَب 1448ھ"
 }
