@@ -1,35 +1,35 @@
 {
   "city": "Loralai",
-  "gregorian_date": "11-12-2026",
-  "hijri_date": "2 Rajab 1448",
-  "hijri_date_ur": "2 رَجَب 1448ھ",
+  "gregorian_date": "12-12-2026",
+  "hijri_date": "3 Rajab 1448",
+  "hijri_date_ur": "3 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "05:46",
-    "Sunrise": "07:12",
+    "Fajr": "05:47",
+    "Sunrise": "07:13",
     "Dhuhr": "12:19",
     "Asr": "15:49",
     "Sunset": "17:26",
     "Maghrib": "17:26",
     "Isha": "18:51",
-    "Imsak": "05:36",
+    "Imsak": "05:37",
     "Midnight": "00:19",
     "Firstthird": "22:01",
-    "Lastthird": "02:36"
+    "Lastthird": "02:37"
   },
-  "fetched_at": "11 December 2026, 02:32 PM",
+  "fetched_at": "12 December 2026, 02:59 PM",
   "jafria": {
-    "Fajr": "05:56",
-    "Sunrise": "07:12",
+    "Fajr": "05:57",
+    "Sunrise": "07:13",
     "Dhuhr": "12:19",
-    "Asr": "15:07",
+    "Asr": "15:08",
     "Sunset": "17:26",
     "Maghrib": "17:42",
     "Isha": "18:32",
-    "Imsak": "05:46",
+    "Imsak": "05:47",
     "Midnight": "00:19",
     "Firstthird": "22:01",
-    "Lastthird": "02:36"
+    "Lastthird": "02:37"
   },
-  "hijri_date_after_maghrib": "3 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "3 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "4 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "4 رَجَب 1448ھ"
 }

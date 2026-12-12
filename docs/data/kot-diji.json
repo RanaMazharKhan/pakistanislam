@@ -1,35 +1,35 @@
 {
   "city": "Kot Diji",
-  "gregorian_date": "11-12-2026",
-  "hijri_date": "2 Rajab 1448",
-  "hijri_date_ur": "2 رَجَب 1448ھ",
+  "gregorian_date": "12-12-2026",
+  "hijri_date": "3 Rajab 1448",
+  "hijri_date_ur": "3 رَجَب 1448ھ",
   "timings": {
     "Fajr": "05:42",
     "Sunrise": "07:05",
-    "Dhuhr": "12:18",
+    "Dhuhr": "12:19",
     "Asr": "15:56",
     "Sunset": "17:32",
     "Maghrib": "17:32",
     "Isha": "18:55",
     "Imsak": "05:32",
-    "Midnight": "00:18",
+    "Midnight": "00:19",
     "Firstthird": "22:03",
     "Lastthird": "02:34"
   },
-  "fetched_at": "11 December 2026, 02:32 PM",
+  "fetched_at": "12 December 2026, 02:59 PM",
   "jafria": {
-    "Fajr": "05:51",
+    "Fajr": "05:52",
     "Sunrise": "07:05",
-    "Dhuhr": "12:18",
+    "Dhuhr": "12:19",
     "Asr": "15:13",
     "Sunset": "17:32",
     "Maghrib": "17:48",
     "Isha": "18:36",
-    "Imsak": "05:41",
-    "Midnight": "00:18",
+    "Imsak": "05:42",
+    "Midnight": "00:19",
     "Firstthird": "22:03",
     "Lastthird": "02:34"
   },
-  "hijri_date_after_maghrib": "3 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "3 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "4 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "4 رَجَب 1448ھ"
 }
