@@ -110,7 +110,7 @@ input,select{font-family:inherit;font-size:1rem;padding:8px 12px;border:1px soli
 <div class="big" id="todayHijri">…</div>
 <div class="small" id="todayGreg"></div>
 </div>
-<p style="margin-top:12px;color:#5b6b63">Note: The Islamic date actually changes at Maghrib (sunset) — the dates on this page follow the calculated calendar reckoning. In Pakistan, the final announcement of the start of a month is made by the Central Ruet-e-Hilal Committee, so the actual date may be one day earlier or later.</p>
+<p style="margin-top:12px;color:#5b6b63">Note: The Islamic date actually changes at Maghrib (sunset) — the dates on this page follow the calculated calendar reckoning. In Pakistan, the final announcement of the start of a month is made by the Central Ruet-e-Hilal Committee, so the actual date may be one day earlier or later. For Rajab 1448 the Ruet-e-Hilal Committee announced 1 Rajab on Friday 11 December 2026, so the date above follows Pakistan's official date; the converter and year table stay on the calculated (Umm al-Qura) calendar.</p>
 
 <h2>🔄 Date Converter</h2>
 <p><b>Gregorian to Hijri:</b></p>
@@ -193,7 +193,16 @@ input,select{font-family:inherit;font-size:1rem;padding:8px 12px;border:1px soli
   }
 
   var now = new Date();
-  var th = g2h(now);
+  // Rajab 1448: Ruet-e-Hilal confirmed 1 Rajab = Fri 11 Dec 2026 in Pakistan,
+  // one day behind Umm al-Qura. While the PKT date is 11 Dec 2026 - 8 Jan 2027,
+  // the "today" display shows Pakistan's official date. The converter and the
+  // year table stay on the calculated Umm al-Qura calendar (see the page note).
+  var pktParts = {};
+  new Intl.DateTimeFormat("en-CA", {timeZone: "Asia/Karachi", year: "numeric", month: "numeric", day: "numeric"})
+    .formatToParts(now).forEach(function(p){ pktParts[p.type] = +p.value; });
+  var pktMs = Date.UTC(pktParts.year, pktParts.month - 1, pktParts.day);
+  var pkOffset = (pktMs >= Date.UTC(2026, 11, 11) && pktMs <= Date.UTC(2027, 0, 8)) ? 86400000 : 0;
+  var th = g2h(new Date(now.getTime() - pkOffset));
   document.getElementById("todayHijri").textContent = hName(th);
   document.getElementById("todayGreg").textContent = fmtG.format(now);
 

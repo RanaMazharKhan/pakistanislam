@@ -108,6 +108,7 @@ a{color:#0a6b4f}
 <div id="hijriToday" style="font-size:32px;line-height:1.5;color:#0a4d3a;font-weight:bold">Loading…</div>
 <div id="gregToday" style="font-size:16px;color:#444"></div>
 </div>
+<p style="text-align:center;color:#0a4d3a;margin:8px 0">Note: The Central Ruet-e-Hilal Committee announced 1 Rajab 1448 on Friday 11 December 2026, so this page shows Pakistan's official Islamic date.</p>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
 <div style="flex:1;min-width:180px;background:#fbf8ef;border:1px solid #e7d9ae;border-radius:12px;padding:12px">
 <b>Tomorrow's Islamic Date</b><br><span id="hijriTomorrow">—</span>
@@ -149,20 +150,27 @@ a{color:#0a6b4f}
     var hMY  = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura", {timeZone: "UTC", month: "long", year: "numeric"});
     var gFmt = new Intl.DateTimeFormat("en-GB-u-ca-gregory", {timeZone: "UTC", day: "numeric", month: "long", year: "numeric"});
     var wFmt = new Intl.DateTimeFormat("en-GB-u-ca-gregory", {timeZone: "UTC", weekday: "long"});
+    // Rajab 1448: Ruet-e-Hilal confirmed 1 Rajab = Fri 11 Dec 2026 in Pakistan,
+    // one day behind Umm al-Qura. While the PKT date is 11 Dec 2026 - 8 Jan 2027,
+    // show Pakistan's official date (the Hijri date of the previous day). From
+    // 9 Jan 2027 (Sha'ban) no offset applies until the next announcement.
+    function hDate(ms){
+      return new Date(ms - ((ms >= Date.UTC(2026, 11, 11) && ms <= Date.UTC(2027, 0, 8)) ? DAY : 0));
+    }
     var today = new Date(base), tomorrow = new Date(base + DAY);
-    document.getElementById("hijriToday").textContent = hBig.format(today);
+    document.getElementById("hijriToday").textContent = hBig.format(hDate(base));
     document.getElementById("gregToday").textContent = "" + gFmt.format(today) + " — " + wFmt.format(today);
-    document.getElementById("hijriTomorrow").textContent = hBig.format(tomorrow);
-    document.getElementById("monthYear").textContent = hMY.format(today);
-    document.getElementById("afterMaghrib").textContent = hTxt.format(tomorrow);
+    document.getElementById("hijriTomorrow").textContent = hBig.format(hDate(base + DAY));
+    document.getElementById("monthYear").textContent = hMY.format(hDate(base));
+    document.getElementById("afterMaghrib").textContent = hTxt.format(hDate(base + DAY));
     var dt = document.querySelectorAll(".dToday");
-    for (var i = 0; i < dt.length; i++) dt[i].textContent = hTxt.format(today);
+    for (var i = 0; i < dt.length; i++) dt[i].textContent = hTxt.format(hDate(base));
     var dm = document.querySelectorAll(".dTomorrow");
-    for (var j = 0; j < dm.length; j++) dm[j].textContent = hTxt.format(tomorrow);
+    for (var j = 0; j < dm.length; j++) dm[j].textContent = hTxt.format(hDate(base + DAY));
     var rows = "";
     for (var k = 0; k < 7; k++) {
       var d = new Date(base + k * DAY);
-      rows += "<tr><td>" + gFmt.format(d) + "</td><td>" + hTxt.format(d) + "</td><td>" + wFmt.format(d) + "</td></tr>";
+      rows += "<tr><td>" + gFmt.format(d) + "</td><td>" + hTxt.format(hDate(base + k * DAY)) + "</td><td>" + wFmt.format(d) + "</td></tr>";
     }
     document.getElementById("weekBody").innerHTML = rows;
   } catch (e) {
