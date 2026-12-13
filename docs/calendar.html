@@ -74,7 +74,7 @@ nav .navlinks a{display:block;padding:12px 10px;border-top:1px solid #eee7d2;fon
 <div class="big" id="todayHijri">…</div>
 <div class="small" id="todayGreg"></div>
 </div>
-<p style="margin-top:12px;color:#5b6b63">نوٹ: اسلامی تاریخ دراصل مغرب سے بدلتی ہے — اس صفحے کی تاریخیں حساب کتابی (کیلنڈر) کے مطابق ہیں۔ پاکستان میں کسی مہینے کے آغاز کا حتمی اعلان مرکزی رویتِ ہلال کمیٹی کرتی ہے، اس لیے اصل تاریخ ایک دن آگے یا پیچھے ہو سکتی ہے۔</p>
+<p style="margin-top:12px;color:#5b6b63">نوٹ: اسلامی تاریخ دراصل مغرب سے بدلتی ہے — اس صفحے کی تاریخیں حساب کتابی (کیلنڈر) کے مطابق ہیں۔ پاکستان میں کسی مہینے کے آغاز کا حتمی اعلان مرکزی رویتِ ہلال کمیٹی کرتی ہے، اس لیے اصل تاریخ ایک دن آگے یا پیچھے ہو سکتی ہے۔ رجب 1448 میں رویتِ ہلال کمیٹی نے یکم رجب جمعہ 11 دسمبر 2026 کا اعلان کیا ہے، اس لیے اوپر والی تاریخ پاکستان کی سرکاری تاریخ کے مطابق ہے؛ کنورٹر اور سال کا جدول حسابی (ام القریٰ) کیلنڈر پر ہیں۔</p>
 
 <h2>🔄 تاریخ کنورٹر</h2>
 <p><b>عیسوی سے ہجری:</b></p>
@@ -137,7 +137,16 @@ nav .navlinks a{display:block;padding:12px 10px;border-top:1px solid #eee7d2;fon
   }
 
   var now = new Date();
-  var th = g2h(now);
+  // Rajab 1448: Ruet-e-Hilal confirmed 1 Rajab = Fri 11 Dec 2026 in Pakistan,
+  // one day behind Umm al-Qura. While the PKT date is 11 Dec 2026 - 8 Jan 2027,
+  // the "today" display shows Pakistan's official date. The converter and the
+  // year table stay on the calculated Umm al-Qura calendar (see the page note).
+  var pktParts = {};
+  new Intl.DateTimeFormat("en-CA", {timeZone: "Asia/Karachi", year: "numeric", month: "numeric", day: "numeric"})
+    .formatToParts(now).forEach(function(p){ pktParts[p.type] = +p.value; });
+  var pktMs = Date.UTC(pktParts.year, pktParts.month - 1, pktParts.day);
+  var pkOffset = (pktMs >= Date.UTC(2026, 11, 11) && pktMs <= Date.UTC(2027, 0, 8)) ? 86400000 : 0;
+  var th = g2h(new Date(now.getTime() - pkOffset));
   document.getElementById("todayHijri").textContent = hName(th);
   document.getElementById("todayGreg").textContent = fmtG.format(now);
 
