@@ -1,35 +1,35 @@
 {
   "city": "Kharan",
-  "gregorian_date": "14-12-2026",
-  "hijri_date": "5 Rajab 1448",
-  "hijri_date_ur": "5 رَجَب 1448ھ",
+  "gregorian_date": "15-12-2026",
+  "hijri_date": "6 Rajab 1448",
+  "hijri_date_ur": "6 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "05:58",
+    "Fajr": "05:59",
     "Sunrise": "07:23",
     "Dhuhr": "12:33",
     "Asr": "16:07",
     "Sunset": "17:43",
     "Maghrib": "17:43",
-    "Isha": "19:07",
-    "Imsak": "05:48",
+    "Isha": "19:08",
+    "Imsak": "05:49",
     "Midnight": "00:33",
-    "Firstthird": "22:16",
-    "Lastthird": "02:49"
+    "Firstthird": "22:17",
+    "Lastthird": "02:50"
   },
-  "fetched_at": "14 December 2026, 01:25 PM",
+  "fetched_at": "15 December 2026, 12:47 AM",
   "jafria": {
-    "Fajr": "06:08",
+    "Fajr": "06:09",
     "Sunrise": "07:23",
     "Dhuhr": "12:33",
     "Asr": "15:25",
     "Sunset": "17:43",
     "Maghrib": "17:59",
-    "Isha": "18:48",
-    "Imsak": "05:58",
+    "Isha": "18:49",
+    "Imsak": "05:59",
     "Midnight": "00:33",
-    "Firstthird": "22:16",
-    "Lastthird": "02:49"
+    "Firstthird": "22:17",
+    "Lastthird": "02:50"
   },
-  "hijri_date_after_maghrib": "6 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "6 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "7 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "7 رَجَب 1448ھ"
 }

@@ -1,8 +1,8 @@
 {
   "city": "Mananwala",
-  "gregorian_date": "14-12-2026",
-  "hijri_date": "5 Rajab 1448",
-  "hijri_date_ur": "5 رَجَب 1448ھ",
+  "gregorian_date": "15-12-2026",
+  "hijri_date": "6 Rajab 1448",
+  "hijri_date_ur": "6 رَجَب 1448ھ",
   "timings": {
     "Fajr": "05:29",
     "Sunrise": "06:56",
@@ -16,20 +16,20 @@
     "Firstthird": "21:40",
     "Lastthird": "02:18"
   },
-  "fetched_at": "14 December 2026, 01:25 PM",
+  "fetched_at": "15 December 2026, 12:47 AM",
   "jafria": {
-    "Fajr": "05:38",
+    "Fajr": "05:39",
     "Sunrise": "06:56",
     "Dhuhr": "11:59",
     "Asr": "14:44",
     "Sunset": "17:02",
-    "Maghrib": "17:18",
+    "Maghrib": "17:19",
     "Isha": "18:09",
-    "Imsak": "05:28",
+    "Imsak": "05:29",
     "Midnight": "23:59",
     "Firstthird": "21:40",
     "Lastthird": "02:18"
   },
-  "hijri_date_after_maghrib": "6 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "6 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "7 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "7 رَجَب 1448ھ"
 }
