@@ -1,35 +1,35 @@
 {
   "city": "Mashkel",
-  "gregorian_date": "15-12-2026",
-  "hijri_date": "6 Rajab 1448",
-  "hijri_date_ur": "6 رَجَب 1448ھ",
+  "gregorian_date": "16-12-2026",
+  "hijri_date": "7 Rajab 1448",
+  "hijri_date_ur": "7 رَجَب 1448ھ",
   "timings": {
     "Fajr": "06:06",
     "Sunrise": "07:30",
     "Dhuhr": "12:41",
     "Asr": "16:15",
-    "Sunset": "17:51",
-    "Maghrib": "17:51",
-    "Isha": "19:15",
+    "Sunset": "17:52",
+    "Maghrib": "17:52",
+    "Isha": "19:16",
     "Imsak": "05:56",
     "Midnight": "00:41",
-    "Firstthird": "22:24",
-    "Lastthird": "02:57"
+    "Firstthird": "22:25",
+    "Lastthird": "02:58"
   },
-  "fetched_at": "15 December 2026, 07:31 PM",
+  "fetched_at": "16 December 2026, 01:52 PM",
   "jafria": {
-    "Fajr": "06:15",
+    "Fajr": "06:16",
     "Sunrise": "07:30",
     "Dhuhr": "12:41",
     "Asr": "15:33",
-    "Sunset": "17:51",
-    "Maghrib": "18:07",
-    "Isha": "18:56",
-    "Imsak": "06:05",
+    "Sunset": "17:52",
+    "Maghrib": "18:08",
+    "Isha": "18:57",
+    "Imsak": "06:06",
     "Midnight": "00:41",
-    "Firstthird": "22:24",
-    "Lastthird": "02:57"
+    "Firstthird": "22:25",
+    "Lastthird": "02:58"
   },
-  "hijri_date_after_maghrib": "7 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "7 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "8 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "8 رَجَب 1448ھ"
 }
