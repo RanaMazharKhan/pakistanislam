@@ -1,35 +1,35 @@
 {
   "city": "Panjgur",
-  "gregorian_date": "17-12-2026",
-  "hijri_date": "8 Rajab 1448",
-  "hijri_date_ur": "8 رَجَب 1448ھ",
+  "gregorian_date": "18-12-2026",
+  "hijri_date": "9 Rajab 1448",
+  "hijri_date_ur": "9 رَجَب 1448ھ",
   "timings": {
     "Fajr": "06:03",
     "Sunrise": "07:26",
-    "Dhuhr": "12:39",
+    "Dhuhr": "12:40",
     "Asr": "16:17",
     "Sunset": "17:53",
     "Maghrib": "17:53",
     "Isha": "19:16",
     "Imsak": "05:53",
-    "Midnight": "00:39",
+    "Midnight": "00:40",
     "Firstthird": "22:24",
     "Lastthird": "02:55"
   },
-  "fetched_at": "17 December 2026, 05:42 AM",
+  "fetched_at": "18 December 2026, 03:38 AM",
   "jafria": {
-    "Fajr": "06:12",
+    "Fajr": "06:13",
     "Sunrise": "07:26",
-    "Dhuhr": "12:39",
+    "Dhuhr": "12:40",
     "Asr": "15:34",
     "Sunset": "17:53",
     "Maghrib": "18:09",
     "Isha": "18:57",
-    "Imsak": "06:02",
-    "Midnight": "00:39",
+    "Imsak": "06:03",
+    "Midnight": "00:40",
     "Firstthird": "22:24",
     "Lastthird": "02:55"
   },
-  "hijri_date_after_maghrib": "9 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "9 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "10 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "10 رَجَب 1448ھ"
 }
