@@ -1,11 +1,11 @@
 {
   "city": "Dalbandin",
-  "gregorian_date": "16-12-2026",
-  "hijri_date": "7 Rajab 1448",
-  "hijri_date_ur": "7 رَجَب 1448ھ",
+  "gregorian_date": "17-12-2026",
+  "hijri_date": "8 Rajab 1448",
+  "hijri_date_ur": "8 رَجَب 1448ھ",
   "timings": {
     "Fajr": "06:04",
-    "Sunrise": "07:28",
+    "Sunrise": "07:29",
     "Dhuhr": "12:38",
     "Asr": "16:11",
     "Sunset": "17:47",
@@ -16,20 +16,20 @@
     "Firstthird": "22:21",
     "Lastthird": "02:55"
   },
-  "fetched_at": "16 December 2026, 01:52 PM",
+  "fetched_at": "17 December 2026, 05:42 AM",
   "jafria": {
-    "Fajr": "06:13",
-    "Sunrise": "07:28",
+    "Fajr": "06:14",
+    "Sunrise": "07:29",
     "Dhuhr": "12:38",
     "Asr": "15:29",
     "Sunset": "17:47",
-    "Maghrib": "18:03",
-    "Isha": "18:52",
-    "Imsak": "06:03",
+    "Maghrib": "18:04",
+    "Isha": "18:53",
+    "Imsak": "06:04",
     "Midnight": "00:38",
     "Firstthird": "22:21",
     "Lastthird": "02:55"
   },
-  "hijri_date_after_maghrib": "8 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "8 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "9 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "9 رَجَب 1448ھ"
 }
