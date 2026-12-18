@@ -1,35 +1,35 @@
 {
   "city": "Khuzdar",
-  "gregorian_date": "18-12-2026",
-  "hijri_date": "9 Rajab 1448",
-  "hijri_date_ur": "9 رَجَب 1448ھ",
+  "gregorian_date": "19-12-2026",
+  "hijri_date": "10 Rajab 1448",
+  "hijri_date_ur": "10 رَجَب 1448ھ",
   "timings": {
     "Fajr": "05:55",
-    "Sunrise": "07:18",
+    "Sunrise": "07:19",
     "Dhuhr": "12:30",
-    "Asr": "16:05",
+    "Asr": "16:06",
     "Sunset": "17:42",
     "Maghrib": "17:42",
-    "Isha": "19:05",
+    "Isha": "19:06",
     "Imsak": "05:45",
     "Midnight": "00:30",
     "Firstthird": "22:14",
-    "Lastthird": "02:46"
+    "Lastthird": "02:47"
   },
-  "fetched_at": "18 December 2026, 03:38 AM",
+  "fetched_at": "19 December 2026, 03:34 AM",
   "jafria": {
-    "Fajr": "06:04",
-    "Sunrise": "07:18",
+    "Fajr": "06:05",
+    "Sunrise": "07:19",
     "Dhuhr": "12:30",
     "Asr": "15:23",
     "Sunset": "17:42",
-    "Maghrib": "17:57",
-    "Isha": "18:46",
-    "Imsak": "05:54",
+    "Maghrib": "17:58",
+    "Isha": "18:47",
+    "Imsak": "05:55",
     "Midnight": "00:30",
     "Firstthird": "22:14",
-    "Lastthird": "02:46"
+    "Lastthird": "02:47"
   },
-  "hijri_date_after_maghrib": "10 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "10 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "11 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "11 رَجَب 1448ھ"
 }

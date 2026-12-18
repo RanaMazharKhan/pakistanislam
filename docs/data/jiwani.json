@@ -1,35 +1,35 @@
 {
   "city": "Jiwani",
-  "gregorian_date": "18-12-2026",
-  "hijri_date": "9 Rajab 1448",
-  "hijri_date_ur": "9 رَجَب 1448ھ",
+  "gregorian_date": "19-12-2026",
+  "hijri_date": "10 Rajab 1448",
+  "hijri_date_ur": "10 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "06:10",
+    "Fajr": "06:11",
     "Sunrise": "07:32",
-    "Dhuhr": "12:49",
+    "Dhuhr": "12:50",
     "Asr": "16:31",
     "Sunset": "18:07",
     "Maghrib": "18:07",
-    "Isha": "19:28",
-    "Imsak": "06:00",
-    "Midnight": "00:49",
+    "Isha": "19:29",
+    "Imsak": "06:01",
+    "Midnight": "00:50",
     "Firstthird": "22:35",
-    "Lastthird": "03:03"
+    "Lastthird": "03:04"
   },
-  "fetched_at": "18 December 2026, 03:38 AM",
+  "fetched_at": "19 December 2026, 03:34 AM",
   "jafria": {
     "Fajr": "06:20",
     "Sunrise": "07:32",
-    "Dhuhr": "12:49",
+    "Dhuhr": "12:50",
     "Asr": "15:47",
     "Sunset": "18:07",
     "Maghrib": "18:22",
     "Isha": "19:10",
     "Imsak": "06:10",
-    "Midnight": "00:49",
+    "Midnight": "00:50",
     "Firstthird": "22:35",
-    "Lastthird": "03:03"
+    "Lastthird": "03:04"
   },
-  "hijri_date_after_maghrib": "10 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "10 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "11 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "11 رَجَب 1448ھ"
 }
