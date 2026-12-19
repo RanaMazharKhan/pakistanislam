@@ -1,35 +1,35 @@
 {
   "city": "Zhob",
-  "gregorian_date": "19-12-2026",
-  "hijri_date": "10 Rajab 1448",
-  "hijri_date_ur": "10 رَجَب 1448ھ",
+  "gregorian_date": "20-12-2026",
+  "hijri_date": "11 Rajab 1448",
+  "hijri_date_ur": "11 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "05:49",
+    "Fajr": "05:50",
     "Sunrise": "07:16",
-    "Dhuhr": "12:19",
-    "Asr": "15:45",
+    "Dhuhr": "12:20",
+    "Asr": "15:46",
     "Sunset": "17:23",
     "Maghrib": "17:23",
-    "Isha": "18:49",
-    "Imsak": "05:39",
-    "Midnight": "00:19",
-    "Firstthird": "22:00",
-    "Lastthird": "02:38"
+    "Isha": "18:50",
+    "Imsak": "05:40",
+    "Midnight": "00:20",
+    "Firstthird": "22:01",
+    "Lastthird": "02:39"
   },
-  "fetched_at": "19 December 2026, 03:34 AM",
+  "fetched_at": "20 December 2026, 02:48 AM",
   "jafria": {
     "Fajr": "05:59",
     "Sunrise": "07:16",
-    "Dhuhr": "12:19",
-    "Asr": "15:04",
+    "Dhuhr": "12:20",
+    "Asr": "15:05",
     "Sunset": "17:23",
-    "Maghrib": "17:39",
+    "Maghrib": "17:40",
     "Isha": "18:30",
     "Imsak": "05:49",
-    "Midnight": "00:19",
-    "Firstthird": "22:00",
-    "Lastthird": "02:38"
+    "Midnight": "00:20",
+    "Firstthird": "22:01",
+    "Lastthird": "02:39"
   },
-  "hijri_date_after_maghrib": "11 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "11 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "12 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "12 رَجَب 1448ھ"
 }
