@@ -1,1 +1,11 @@
-{"country":"Pakistan","hijri_date_override":"","method":1,"note":"method 1 = University of Islamic Sciences, Karachi. school 1 = Hanafi Asr. hijri_date_override khaali rakhen; sirf tab bharen jab Ruet-e-Hilal ke elaan se Hijri date API wali date se farq ho, misal: '15 Ramadan 1448'. Override lagne par tamam pages par wohi date dikhegi.","school":1,"site_name":"Pakistan Islam Portal"}
+{
+  "country": "Pakistan",
+  "hijri_date_override": "",
+  "method": 1,
+  "note": "method 1 = University of Islamic Sciences, Karachi. school 1 = Hanafi Asr. hijri_date_override khaali rakhen; sirf tab bharen jab Ruet-e-Hilal ke elaan se Hijri date API wali date se farq ho, misal: '15 Ramadan 1448'. Override lagne par tamam pages par wohi date dikhegi. hijri_offset: Ruet-e-Hilal confirmed date API se farq ho to dinon ka offset aur us ki date range (inclusive); range khatam hone par naya elaan check kar ke hi badlein. Rajab 1448: 1 Rajab Pakistan 11 Dec 2026, API 10 Dec, offset -1 till 8 Jan 2027 (Shaban sighting check).",
+  "school": 1,
+  "site_name": "Pakistan Islam Portal",
+  "hijri_offset_days": -1,
+  "hijri_offset_from": "2026-12-11",
+  "hijri_offset_until": "2027-01-08"
+}
