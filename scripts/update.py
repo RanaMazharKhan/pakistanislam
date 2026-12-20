@@ -233,6 +233,38 @@ def gregorian_en(dd_mm_yyyy):
         return nice_date(dd_mm_yyyy)
 
 
+def hijri_offset_for(config, gregorian_date):
+    """Ruet-e-Hilal ki confirmed date API (Umalqura) se farq ho to offset.
+
+    config: hijri_offset_days (misal -1), hijri_offset_from / _until
+    (YYYY-MM-DD, dono inclusive). Range ke bahir offset 0 hai — naya
+    mahina chand ke elaan ke baghair auto-apply nahi hota.
+    """
+    try:
+        offset = int(config.get("hijri_offset_days", 0) or 0)
+    except (TypeError, ValueError):
+        return 0
+    if not offset:
+        return 0
+    day = gregorian_date.date().isoformat() \
+        if hasattr(gregorian_date, "date") else str(gregorian_date)
+    start = str(config.get("hijri_offset_from", "") or "")
+    until = str(config.get("hijri_offset_until", "") or "")
+    if start and day < start:
+        return 0
+    if until and day > until:
+        return 0
+    return offset
+
+
+def hijri_strings(hij):
+    """Aladhan hijri dict -> (English, Urdu) date strings."""
+    en = hij["day"] + " " + hij["month"]["en"] + " " + hij["year"]
+    ur = hij["day"] + " " + hij["month"].get("ar", hij["month"]["en"]) \
+        + " " + hij["year"] + "ھ"
+    return en, ur
+
+
 def render(template, values):
     out = template
     for key, val in values.items():
@@ -534,8 +566,12 @@ def write_monthly_pages(cities, config, site_name, updated_at, monthly_tpl,
     aur English version docs/english/monthly/<slug>.html.
     Mahina badle baghair dobara generate nahi karta (marker file .month)."""
     now = datetime.now(PKT)
+    # Hijri offset badle to monthly pages bhi dobara banein (marker tag me shamil)
+    offset_tag = str(config.get("hijri_offset_days", 0)) + str(
+        config.get("hijri_offset_from", "")) + str(
+        config.get("hijri_offset_until", ""))
     tag = f"{now.year}-{now.month:02d}-" + hashlib.md5(
-        monthly_tpl.encode("utf-8")).hexdigest()[:8]
+        (monthly_tpl + offset_tag).encode("utf-8")).hexdigest()[:8]
     mdir = os.path.join(ROOT, "docs", "monthly")
     os.makedirs(mdir, exist_ok=True)
     marker = os.path.join(mdir, ".month")
@@ -549,7 +585,7 @@ def write_monthly_pages(cities, config, site_name, updated_at, monthly_tpl,
     edir = os.path.join(ROOT, "docs", "english", "monthly")
     if english_monthly_tpl:
         en_tag = f"{now.year}-{now.month:02d}-" + hashlib.md5(
-            english_monthly_tpl.encode("utf-8")).hexdigest()[:8]
+            (english_monthly_tpl + offset_tag).encode("utf-8")).hexdigest()[:8]
         os.makedirs(edir, exist_ok=True)
         en_marker = os.path.join(edir, ".month")
         en_stale = True
@@ -572,8 +608,21 @@ def write_monthly_pages(cities, config, site_name, updated_at, monthly_tpl,
                                                    now.month, method, school))
             rows = []
             rows_en = []
-            for day in payload["data"]:
+            for idx_day, day in enumerate(payload["data"]):
                 g, h = day["date"]["gregorian"], day["date"]["hijri"]
+                # Pakistan ki confirmed date API se peeche ho (offset -1)
+                # to is din ki Hijri date pichle din wali hai.
+                try:
+                    g_date = datetime.strptime(
+                        g["date"], "%d-%m-%Y").date()
+                except (KeyError, ValueError):
+                    g_date = None
+                if g_date is not None and hijri_offset_for(
+                        config, g_date) == -1:
+                    if idx_day > 0:
+                        h = payload["data"][idx_day - 1]["date"]["hijri"]
+                    elif int(h["day"]) > 1:
+                        h = dict(h, day=str(int(h["day"]) - 1))
                 tt = clean_timings(day["timings"])
                 cells = ("<td>" + tt["Fajr"] + "</td><td>" + tt["Sunrise"] + "</td><td>"
                          + tt["Dhuhr"] + "</td><td>" + tt["Asr"] + "</td><td>"
@@ -651,6 +700,38 @@ def main():
     site_name = config.get("site_name", "Pakistan Islam Portal")
     country = config.get("country", "Pakistan")
     hijri_override = config.get("hijri_date_override", "").strip()
+    # Ruet-e-Hilal offset: API ki Hijri date Pakistan se aage/peeche ho to
+    # shifted Gregorian date ki Hijri date aik dafa fetch kar ke sab pages
+    # par wohi dikhayein (timings aaj ki hi rehti hain). Misal: 1 Rajab
+    # 1448 Pakistan me 11 Dec 2026 confirm hua, API 10 Dec deta tha,
+    # is liye 11 Dec 2026–8 Jan 2027 offset -1 hai.
+    offset_today = hijri_offset_for(config, now_pkt)
+    offset_tomorrow = hijri_offset_for(config, tomorrow_pkt)
+    shifted_hijri = None        # (en, ur) aaj ke liye
+    shifted_hijri_after = None  # (en, ur) Maghrib ke baad ke liye
+    if offset_today or offset_tomorrow:
+        try:
+            for target, base in (("today", now_pkt),
+                                 ("after", tomorrow_pkt)):
+                off = offset_today if target == "today" else offset_tomorrow
+                shifted_day = base + timedelta(days=off)
+                payload = fetch_json(city_url(
+                    "Lahore", country, config.get("method", 1),
+                    config.get("school", 1),
+                    date=shifted_day.strftime("%d-%m-%Y")))
+                pair = hijri_strings(payload["data"]["date"]["hijri"])
+                if target == "today":
+                    shifted_hijri = pair
+                else:
+                    shifted_hijri_after = pair
+            print("Hijri offset active: today " + str(offset_today)
+                  + " -> " + str(shifted_hijri)
+                  + ", after Maghrib " + str(offset_tomorrow)
+                  + " -> " + str(shifted_hijri_after))
+        except Exception as e:
+            print("WARNING: Hijri offset fetch fail, API date chalegi: "
+                  + str(e), file=sys.stderr)
+            shifted_hijri = shifted_hijri_after = None
 
     data_dir = os.path.join(ROOT, "docs", "data")
     os.makedirs(data_dir, exist_ok=True)
@@ -739,6 +820,10 @@ def main():
             "hijri_date_ur", hijri_show)
         hijri_after_ur_show = hijri_override if hijri_override else record.get(
             "hijri_date_after_maghrib_ur", "")
+        if not hijri_override and shifted_hijri:
+            hijri_show, hijri_ur_show = shifted_hijri
+        if not hijri_override and shifted_hijri_after:
+            hijri_after_show, hijri_after_ur_show = shifted_hijri_after
         page = render(city_tpl, {
             "SITE_NAME": site_name,
             "CITY_UR": city.get("name_ur", name),
@@ -772,8 +857,8 @@ def main():
             "CITY_UR": city.get("name_ur", name),
             "CITY_SLUG": slug,
             "GREGORIAN_DATE_EN": gregorian_en(record["gregorian_date"]),
-            "HIJRI_EN": record["hijri_date"],
-            "HIJRI_EN_AFTER": record.get("hijri_date_after_maghrib", ""),
+            "HIJRI_EN": hijri_show,
+            "HIJRI_EN_AFTER": hijri_after_show,
             "MAGHRIB_TIME": t.get("Maghrib", ""),
             "FAJR": t.get("Fajr", ""),
             "SUNRISE": t.get("Sunrise", ""),
@@ -811,8 +896,8 @@ def main():
             home_hijri_after_ur = hijri_after_ur_show
             home_maghrib = t.get("Maghrib", "")
             home_gregorian_en = gregorian_en(record["gregorian_date"])
-            home_hijri_en = record["hijri_date"]
-            home_hijri_en_after = record.get("hijri_date_after_maghrib", "")
+            home_hijri_en = hijri_show
+            home_hijri_en_after = hijri_after_show
         ok += 1
 
     if ok == 0:
