@@ -1,35 +1,35 @@
 {
   "city": "Thatta",
-  "gregorian_date": "20-12-2026",
-  "hijri_date": "11 Rajab 1448",
-  "hijri_date_ur": "11 رَجَب 1448ھ",
+  "gregorian_date": "21-12-2026",
+  "hijri_date": "12 Rajab 1448",
+  "hijri_date_ur": "12 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "05:46",
+    "Fajr": "05:47",
     "Sunrise": "07:08",
     "Dhuhr": "12:26",
     "Asr": "16:08",
     "Sunset": "17:44",
     "Maghrib": "17:44",
-    "Isha": "19:05",
-    "Imsak": "05:36",
+    "Isha": "19:06",
+    "Imsak": "05:37",
     "Midnight": "00:26",
     "Firstthird": "22:12",
     "Lastthird": "02:40"
   },
-  "fetched_at": "20 December 2026, 06:35 PM",
+  "fetched_at": "21 December 2026, 03:02 AM",
   "jafria": {
     "Fajr": "05:56",
     "Sunrise": "07:08",
     "Dhuhr": "12:26",
-    "Asr": "15:24",
+    "Asr": "15:25",
     "Sunset": "17:44",
-    "Maghrib": "17:59",
+    "Maghrib": "18:00",
     "Isha": "18:47",
     "Imsak": "05:46",
     "Midnight": "00:26",
     "Firstthird": "22:12",
     "Lastthird": "02:40"
   },
-  "hijri_date_after_maghrib": "12 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "12 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "13 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "13 رَجَب 1448ھ"
 }
