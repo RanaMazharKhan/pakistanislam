@@ -385,6 +385,7 @@ SITEMAP_STATIC = [
     "witr-namaz.html",
     "namaz-ka-tarika.html",
     "rajab.html",
+    "shaban.html",
     "zakat-calculator.html",
     "chand-raat.html",
     "eid-prayer-time.html",
