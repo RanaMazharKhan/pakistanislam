@@ -383,6 +383,8 @@ SITEMAP_STATIC = [
     "qaza-namaz.html",
     "tahajjud.html",
     "witr-namaz.html",
+    "salat-ul-tasbih.html",
+    "english/salat-ul-tasbih.html",
     "namaz-ka-tarika.html",
     "rajab.html",
     "shaban.html",
