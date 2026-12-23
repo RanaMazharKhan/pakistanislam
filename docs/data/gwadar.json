@@ -1,35 +1,35 @@
 {
   "city": "Gwadar",
-  "gregorian_date": "23-12-2026",
-  "hijri_date": "14 Rajab 1448",
-  "hijri_date_ur": "14 رَجَب 1448ھ",
+  "gregorian_date": "24-12-2026",
+  "hijri_date": "15 Rajab 1448",
+  "hijri_date_ur": "15 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "06:11",
-    "Sunrise": "07:33",
-    "Dhuhr": "12:50",
-    "Asr": "16:31",
-    "Sunset": "18:07",
-    "Maghrib": "18:07",
+    "Fajr": "06:12",
+    "Sunrise": "07:34",
+    "Dhuhr": "12:51",
+    "Asr": "16:32",
+    "Sunset": "18:08",
+    "Maghrib": "18:08",
     "Isha": "19:29",
-    "Imsak": "06:01",
-    "Midnight": "00:50",
+    "Imsak": "06:02",
+    "Midnight": "00:51",
     "Firstthird": "22:36",
-    "Lastthird": "03:04"
+    "Lastthird": "03:05"
   },
-  "fetched_at": "23 December 2026, 10:56 AM",
+  "fetched_at": "24 December 2026, 04:37 AM",
   "jafria": {
     "Fajr": "06:21",
-    "Sunrise": "07:33",
-    "Dhuhr": "12:50",
+    "Sunrise": "07:34",
+    "Dhuhr": "12:51",
     "Asr": "15:48",
-    "Sunset": "18:07",
+    "Sunset": "18:08",
     "Maghrib": "18:23",
-    "Isha": "19:10",
+    "Isha": "19:11",
     "Imsak": "06:11",
-    "Midnight": "00:50",
+    "Midnight": "00:51",
     "Firstthird": "22:36",
-    "Lastthird": "03:04"
+    "Lastthird": "03:05"
   },
-  "hijri_date_after_maghrib": "15 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "15 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "16 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "16 رَجَب 1448ھ"
 }
