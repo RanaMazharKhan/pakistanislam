@@ -1,35 +1,35 @@
 {
   "city": "Astore",
-  "gregorian_date": "26-12-2026",
-  "hijri_date": "17 Rajab 1448",
-  "hijri_date_ur": "17 رَجَب 1448ھ",
+  "gregorian_date": "27-12-2026",
+  "hijri_date": "18 Rajab 1448",
+  "hijri_date_ur": "18 رَجَب 1448ھ",
   "timings": {
-    "Fajr": "05:36",
+    "Fajr": "05:37",
     "Sunrise": "07:08",
-    "Dhuhr": "12:01",
+    "Dhuhr": "12:02",
     "Asr": "15:16",
-    "Sunset": "16:54",
-    "Maghrib": "16:54",
+    "Sunset": "16:55",
+    "Maghrib": "16:55",
     "Isha": "18:26",
-    "Imsak": "05:26",
-    "Midnight": "00:01",
+    "Imsak": "05:27",
+    "Midnight": "00:02",
     "Firstthird": "21:39",
-    "Lastthird": "02:23"
+    "Lastthird": "02:24"
   },
-  "fetched_at": "26 December 2026, 11:29 AM",
+  "fetched_at": "27 December 2026, 03:34 AM",
   "jafria": {
     "Fajr": "05:47",
     "Sunrise": "07:08",
-    "Dhuhr": "12:01",
-    "Asr": "14:36",
-    "Sunset": "16:54",
-    "Maghrib": "17:12",
-    "Isha": "18:05",
+    "Dhuhr": "12:02",
+    "Asr": "14:37",
+    "Sunset": "16:55",
+    "Maghrib": "17:13",
+    "Isha": "18:06",
     "Imsak": "05:37",
-    "Midnight": "00:01",
+    "Midnight": "00:02",
     "Firstthird": "21:39",
-    "Lastthird": "02:23"
+    "Lastthird": "02:24"
   },
-  "hijri_date_after_maghrib": "18 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "18 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "19 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "19 رَجَب 1448ھ"
 }
