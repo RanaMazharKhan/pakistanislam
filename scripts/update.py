@@ -265,6 +265,23 @@ def hijri_strings(hij):
     return en, ur
 
 
+def shift_hijri_day(text, offset):
+    """Hijri date string ke din number par offset lagayein.
+
+    Sirf tab jab naya din 1..30 ke andar rahe; warna text waisa hi.
+    """
+    if not text:
+        return text
+    parts = str(text).split(" ", 1)
+    try:
+        day = int(parts[0]) + offset
+    except ValueError:
+        return text
+    if day < 1 or day > 30 or len(parts) < 2:
+        return text
+    return str(day) + " " + parts[1]
+
+
 def render(template, values):
     out = template
     for key, val in values.items():
@@ -730,10 +747,17 @@ def main():
                                  ("after", tomorrow_pkt)):
                 off = offset_today if target == "today" else offset_tomorrow
                 shifted_day = base + timedelta(days=off)
-                payload = fetch_json(city_url(
-                    "Lahore", country, config.get("method", 1),
-                    config.get("school", 1),
-                    date=shifted_day.strftime("%d-%m-%Y")))
+                payload = None
+                for _attempt in range(3):
+                    try:
+                        payload = fetch_json(city_url(
+                            "Lahore", country, config.get("method", 1),
+                            config.get("school", 1),
+                            date=shifted_day.strftime("%d-%m-%Y")))
+                        break
+                    except Exception:
+                        if _attempt == 2:
+                            raise
                 pair = hijri_strings(payload["data"]["date"]["hijri"])
                 if target == "today":
                     shifted_hijri = pair
@@ -837,8 +861,20 @@ def main():
             "hijri_date_after_maghrib_ur", "")
         if not hijri_override and shifted_hijri:
             hijri_show, hijri_ur_show = shifted_hijri
+        elif not hijri_override and offset_today:
+            # Shifted fetch fail ho jaye to API date as-is dikhana ghalat
+            # hai (28 Dec 2026 ko 19 Rajab live ho gaya tha jabke
+            # Pakistan 18 Rajab tha) — din ka number offset se badal
+            # dein; mahina badalne wali surat mein purani date rehti hai.
+            hijri_show = shift_hijri_day(hijri_show, offset_today)
+            hijri_ur_show = shift_hijri_day(hijri_ur_show, offset_today)
         if not hijri_override and shifted_hijri_after:
             hijri_after_show, hijri_after_ur_show = shifted_hijri_after
+        elif not hijri_override and offset_tomorrow:
+            hijri_after_show = shift_hijri_day(hijri_after_show,
+                                               offset_tomorrow)
+            hijri_after_ur_show = shift_hijri_day(hijri_after_ur_show,
+                                                  offset_tomorrow)
         page = render(city_tpl, {
             "SITE_NAME": site_name,
             "CITY_UR": city.get("name_ur", name),
