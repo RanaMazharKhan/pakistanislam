@@ -414,6 +414,8 @@ SITEMAP_STATIC = [
     "english/tayammum.html",
     "namaz-e-istisqa.html",
     "english/namaz-e-istisqa.html",
+    "namaz-e-juma.html",
+    "english/namaz-e-juma.html",
     "namaz-ka-tarika.html",
     "rajab.html",
     "shaban.html",
