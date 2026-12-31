@@ -1,0 +1,29 @@
+# Pakistan Islam Portal
+
+> Free Islamic portal for Pakistan in Urdu (Nastaliq) and English: daily namaz
+> (prayer) timings for 390 cities, Ramadan timetables, Islamic (Hijri) date and
+> calendar, complete Quran with Urdu and English translation, six Hadith books,
+> masnoon duas, Hajj/Umrah guides and Islamic names. Prayer times use the
+> University of Islamic Sciences, Karachi method (Fajr/Isha 18 degrees) with
+> Hanafi Asr; Jafria timings are also shown. Hijri dates follow Pakistan's
+> Ruet-e-Hilal announcements; expected dates are labelled as expected.
+
+## Main sections
+- [Prayer times in Pakistan today](https://pakistanislam.tech/english/): namaz timing for 390 cities
+- [Islamic date today in Pakistan](https://pakistanislam.tech/english/islamic-date-today.html)
+- [Hijri calendar and date converter](https://pakistanislam.tech/english/calendar.html)
+- [Ramadan 2027 timetable](https://pakistanislam.tech/english/ramadan.html): sehri and iftar times per city
+- [Quran Kareem](https://pakistanislam.tech/english/surah/yaseen.html): all 114 surahs, Arabic with translation
+- [Hadith](https://pakistanislam.tech/english/hadith/): Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasai, Ibn Majah
+- [Masnoon duas](https://pakistanislam.tech/english/duas/)
+- [Zakat calculator](https://pakistanislam.tech/english/zakat-calculator.html)
+- [Islamic names](https://pakistanislam.tech/english/names/)
+
+## Urdu version
+- [آج کی نماز ٹائمنگ پاکستان](https://pakistanislam.tech/)
+- [آج کی اسلامی تاریخ](https://pakistanislam.tech/islamic-date-today.html)
+- [رمضان 2027 ٹائم ٹیبل](https://pakistanislam.tech/ramadan.html)
+
+## About
+- [About Pakistan Islam Portal](https://pakistanislam.tech/english/about.html)
+- [Contact](https://pakistanislam.tech/english/contact.html)
