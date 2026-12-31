@@ -559,18 +559,23 @@ SITEMAP_STATIC = [
 
 
 def write_sitemap(done_slugs):
-    # Rozana update ke saath sitemap bhi khud taaza ho jata hai.
+    # Sitemap: hreflang alternates (xhtml:link) har UR/EN jode par, taake
+    # surah/hadith pages (jin ke HTML me hreflang nahi) bhi cover hon.
+    # lastmod sirf un pages par jo rozana regenerate hote hain (home + city);
+    # baqi par jhoota rozana lastmod Google ignore kar deta hai.
     today = datetime.now(PKT).strftime("%Y-%m-%d")
-    urls, seen = [], set()
+    month_start = today[:8] + "01"
+    paths, seen, lastmod = [], set(), {}
 
-    def add(path):
-        u = SITEMAP_BASE + path
-        if u not in seen:
-            seen.add(u)
-            urls.append(u)
+    def add(path, lm=None):
+        if path not in seen:
+            seen.add(path)
+            paths.append(path)
+            if lm:
+                lastmod[path] = lm
 
     for p in SITEMAP_STATIC:
-        add(p)
+        add(p, today if p in ("", "english/") else None)
     # Hadith books: hub + har kitab ke tamam abwab pages khud shamil karen
     hadith_dir = os.path.join(ROOT, "docs", "hadith")
     for dirpath, _dirnames, filenames in os.walk(hadith_dir):
@@ -579,36 +584,67 @@ def write_sitemap(done_slugs):
                 rel = os.path.relpath(os.path.join(dirpath, fn),
                                       os.path.join(ROOT, "docs"))
                 add(rel.replace(os.sep, "/"))
+    # Urdu surah pages (pehle sirf chand SITEMAP_STATIC me the)
+    surah_dir = os.path.join(ROOT, "docs", "surah")
+    if os.path.isdir(surah_dir):
+        for fn in sorted(os.listdir(surah_dir)):
+            if fn.endswith(".html"):
+                add("surah/" + fn)
     for slug in done_slugs:
-        add(slug + ".html")
+        add(slug + ".html", today)
     for slug in done_slugs:
-        # Ramadan per-city page sirf tab shamil karen jab file asal me maujood ho
         if os.path.exists(os.path.join(ROOT, "docs", "ramadan", slug + ".html")):
             add("ramadan/" + slug + ".html")
     for slug in done_slugs:
-        # Monthly timetable page bhi sirf tab, jab file maujood ho
         if os.path.exists(os.path.join(ROOT, "docs", "monthly", slug + ".html")):
-            add("monthly/" + slug + ".html")
-    # English version: docs/english/ ke tamam pages (home, cities, monthly,
-    # ramadan, surah, hadith, sections) jo asal me maujood hon
+            add("monthly/" + slug + ".html", month_start)
+    # English version: docs/english/ ke tamam pages jo asal me maujood hon
     en_dir = os.path.join(ROOT, "docs", "english")
     for dirpath, _dirnames, filenames in os.walk(en_dir):
         for fn in sorted(filenames):
             if fn.endswith(".html"):
                 rel = os.path.relpath(os.path.join(dirpath, fn),
                                       os.path.join(ROOT, "docs"))
-                add(rel.replace(os.sep, "/"))
+                rel = rel.replace(os.sep, "/")
+                lm = None
+                if rel.startswith("english/monthly/"):
+                    lm = month_start
+                elif rel[len("english/"):-len(".html")] in done_slugs:
+                    lm = today  # EN city pages rozana regenerate hote hain
+                add(rel, lm)
+
+    def pair(path):
+        """(ur_path, en_path) agar dono sitemap me hon, warna None."""
+        if path == "urdu/" or path.startswith("urdu/"):
+            return None
+        if path.startswith("english/"):
+            ur, en = path[len("english/"):], path
+        else:
+            ur, en = path, "english/" + path
+        if ur in seen and en in seen:
+            return ur, en
+        return None
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u in urls:
-        lines.append("<url><loc>" + u + "</loc><lastmod>" + today + "</lastmod></url>")
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+             'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for path in paths:
+        parts = ["<url><loc>" + SITEMAP_BASE + path + "</loc>"]
+        pr = pair(path)
+        if pr:
+            ur, en = pr
+            for lang, alt in (("ur", ur), ("en", en), ("x-default", ur)):
+                parts.append('<xhtml:link rel="alternate" hreflang="' + lang +
+                             '" href="' + SITEMAP_BASE + alt + '"/>')
+        if path in lastmod:
+            parts.append("<lastmod>" + lastmod[path] + "</lastmod>")
+        parts.append("</url>")
+        lines.append("".join(parts))
     lines.append("</urlset>")
     out = os.path.join(ROOT, "docs", "sitemap.xml")
     with open(out, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("Sitemap update hua: " + str(len(urls)) + " URLs")
-
+    print("Sitemap update hua: " + str(len(paths)) + " URLs")
 
 def write_monthly_pages(cities, config, site_name, updated_at, monthly_tpl,
                         english_monthly_tpl=None):
