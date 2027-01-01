@@ -420,6 +420,8 @@ SITEMAP_STATIC = [
     "english/chhe-kalme.html",
     "azan-ka-jawab.html",
     "english/azan-ka-jawab.html",
+    "namaz-e-ishraq-chasht.html",
+    "english/namaz-e-ishraq-chasht.html",
     "jamat-ul-vida.html",
     "english/jamat-ul-vida.html",
     "roza-rakhne-ka-tarika.html",
