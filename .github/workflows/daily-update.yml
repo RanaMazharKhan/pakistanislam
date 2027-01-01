@@ -1,28 +1,23 @@
 name: Daily Update
 
 # Roz raat 12 baje PKT (19:00 UTC) par khud chalta hai.
-# Pehli push par bhi chalta hai, taake site par foran asli data aa jaye.
 # Haath se chalane ke liye: GitHub repo -> Actions -> Daily Update -> Run workflow.
+# Push trigger jaan boojh kar NAHI hai: upload ke baad hum manual run chalate
+# hain, aur push-triggered run usi waqt generate/push kar ke takra jata tha
+# (ek run fail ho jata tha, site doosre se update ho jati thi).
 on:
   schedule:
     - cron: "0 19 * * *"
-  push:
-    branches: [main]
-    paths:
-      - "scripts/**"
-      - "templates/**"
-      - "cities.json"
-      - "config.json"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# Aik waqt me sirf aik run — do runs aik saath push kar ke takrayen nahi
-# (is takraar se run #2 aur #6 fail hue thay). Doosri run line me lagegi.
+# Aik waqt me sirf aik run; naya run purane ko cancel kar dega taake
+# purana (stale commit par) run baad me push kar ke fail na ho.
 concurrency:
   group: daily-update
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   update:
@@ -43,4 +38,5 @@ jobs:
           git config user.email "daily-update-bot@users.noreply.github.com"
           git add docs
           git diff --cached --quiet || git commit -m "Daily update: $(date -u +%F)"
+          git pull --rebase origin main
           git push
