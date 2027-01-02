@@ -422,6 +422,8 @@ SITEMAP_STATIC = [
     "english/azan-ka-jawab.html",
     "namaz-e-ishraq-chasht.html",
     "english/namaz-e-ishraq-chasht.html",
+    "roza-kin-cheezon-se-toot-jata-hai.html",
+    "english/roza-kin-cheezon-se-toot-jata-hai.html",
     "jamat-ul-vida.html",
     "english/jamat-ul-vida.html",
     "roza-rakhne-ka-tarika.html",
