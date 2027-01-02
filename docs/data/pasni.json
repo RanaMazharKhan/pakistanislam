@@ -1,35 +1,35 @@
 {
   "city": "Pasni",
-  "gregorian_date": "01-01-2027",
-  "hijri_date": "23 Rajab 1448",
-  "hijri_date_ur": "23 رَجَب 1448ھ",
+  "gregorian_date": "02-01-2027",
+  "hijri_date": "24 Rajab 1448",
+  "hijri_date_ur": "24 رَجَب 1448ھ",
   "timings": {
     "Fajr": "06:10",
     "Sunrise": "07:32",
     "Dhuhr": "12:50",
-    "Asr": "16:31",
+    "Asr": "16:32",
     "Sunset": "18:08",
     "Maghrib": "18:08",
-    "Isha": "19:29",
+    "Isha": "19:30",
     "Imsak": "06:00",
     "Midnight": "00:50",
     "Firstthird": "22:36",
     "Lastthird": "03:04"
   },
-  "fetched_at": "01 January 2027, 12:16 PM",
+  "fetched_at": "02 January 2027, 05:24 AM",
   "jafria": {
-    "Fajr": "06:19",
+    "Fajr": "06:20",
     "Sunrise": "07:32",
     "Dhuhr": "12:50",
-    "Asr": "15:47",
+    "Asr": "15:48",
     "Sunset": "18:08",
-    "Maghrib": "18:23",
-    "Isha": "19:10",
-    "Imsak": "06:09",
+    "Maghrib": "18:24",
+    "Isha": "19:11",
+    "Imsak": "06:10",
     "Midnight": "00:50",
     "Firstthird": "22:36",
     "Lastthird": "03:04"
   },
-  "hijri_date_after_maghrib": "24 Rajab 1448",
-  "hijri_date_after_maghrib_ur": "24 رَجَب 1448ھ"
+  "hijri_date_after_maghrib": "25 Rajab 1448",
+  "hijri_date_after_maghrib_ur": "25 رَجَب 1448ھ"
 }
